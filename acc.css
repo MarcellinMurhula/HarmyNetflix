@@ -1,0 +1,76 @@
+*{
+ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+body{
+background: beige;
+}
+h2,h4,h5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: black;
+   
+}
+h1{
+    overflow: hidden;
+    width: 100%;
+    margin-left: -10px;
+    font-size: 2rem;
+    font-weight: 600;
+    align-items: center;
+    padding: 10px;
+   animation: anime 2s ease-out;
+}
+@keyframes anime{
+    from{
+        opacity: 0;
+        width: O;
+    }
+}
+h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-size: 0.9rem;
+    align-items: center;
+}
+h5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.serie,
+.Songs{
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    gap:20px;
+    align-items: center;
+    box-shadow: 0 solid rgba(247, 244, 244, 0.979);
+}
+.Songs h2, 
+.serie h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 1.8rem;
+    color: black;
+
+}
+@media(max-width:740px){
+    body::before{
+        display: none;
+    }
+    nav, .serie, .Songs, h1,h4,h5{
+        padding: 20px;
+    }
+    nav a #logo{
+        width: 140px;
+    }
+    .serie, .Songs,h1,h4,h5{
+        top: 43%;
+        width: 100%;
+    }
+    .complet form{
+        margin: 23px 0 40px;
+    }
+} 
